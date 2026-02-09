@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 216 60% 15%;
+    --card: 210 40% 97%;
+    --card-foreground: 216 60% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 60% 15%;
+    --primary: 216 72% 14%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 216 60% 15%;
+    --muted: 210 30% 94%;
+    --muted-foreground: 216 20% 46%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 60%;
+    --chart-1: 217 91% 60%;
+    --chart-2: 216 72% 14%;
+    --chart-3: 210 40% 70%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Hide cursor globally on desktop for custom cursor */
+@media (min-width: 769px) {
+  * {
+    cursor: none !important;
+  }
+}
