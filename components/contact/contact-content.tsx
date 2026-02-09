@@ -27,7 +27,7 @@ const socialLinks = [
     name: "Instagram",
     handle: "@kohvi.id",
     icon: Instagram,
-    url: "https://www.instagram.com/kohvi.id/",
+    url: "https://www.instagram.com/kohvi.id?igsh=MWIyNzZyejUxdjZzMA==",
     color: "bg-gradient-to-br from-[#833AB4] via-[#FD1D1D] to-[#F77737]",
   },
   {
